@@ -1,0 +1,18 @@
+﻿{
+    "Date":  "2026-12-25T15:13:39.9437020+05:30",
+    "Folder":  "C:\\Users\\hp\\Desktop\\PowerRenamePro\\TestFiles",
+    "Changes":  [
+                    {
+                        "OldName":  "document.pdf",
+                        "NewName":  "BASHED_document.pdf"
+                    },
+                    {
+                        "OldName":  "image.png",
+                        "NewName":  "BASHED_image.png"
+                    },
+                    {
+                        "OldName":  "photo.jpg",
+                        "NewName":  "BASHED_photo.jpg"
+                    }
+                ]
+}

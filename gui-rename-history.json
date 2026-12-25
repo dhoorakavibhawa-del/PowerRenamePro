@@ -1,0 +1,38 @@
+﻿[
+    {
+        "Date":  "2026-12-25T15:19:57.5587058+05:30",
+        "Folder":  "C:\\Users\\hp\\Desktop\\PowerRenamePro\\TestFiles",
+        "Changes":  [
+                        {
+                            "OldName":  "document.pdf",
+                            "NewName":  "BASHED_document.pdf"
+                        },
+                        {
+                            "OldName":  "image.png",
+                            "NewName":  "BASHED_image.png"
+                        },
+                        {
+                            "OldName":  "photo.jpg",
+                            "NewName":  "BASHED_photo.jpg"
+                        }
+                    ]
+    },
+    {
+        "Date":  "2026-12-25 16:48:14",
+        "Operation":  "Add Prefix",
+        "Files":  [
+                      {
+                          "Old":  "C:\\Users\\hp\\Desktop\\PowerRenamePro\\TestFiles\\BASHED_document.pdf",
+                          "New":  "C:\\Users\\hp\\Desktop\\PowerRenamePro\\TestFiles\\BASHED_document.pdf"
+                      },
+                      {
+                          "Old":  "C:\\Users\\hp\\Desktop\\PowerRenamePro\\TestFiles\\BASHED_image.png",
+                          "New":  "C:\\Users\\hp\\Desktop\\PowerRenamePro\\TestFiles\\BASHED_image.png"
+                      },
+                      {
+                          "Old":  "C:\\Users\\hp\\Desktop\\PowerRenamePro\\TestFiles\\BASHED_photo.jpg",
+                          "New":  "C:\\Users\\hp\\Desktop\\PowerRenamePro\\TestFiles\\BASHED_photo.jpg"
+                      }
+                  ]
+    }
+]
